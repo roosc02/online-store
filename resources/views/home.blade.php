@@ -1,15 +1,19 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Online Store</title>
-</head>
-<body>
-    <h1>Bienvenido a Online Store</h1>
-    <p>Mi primera tienda en línea desarrollada con Laravel.</p>
+@extends('layouts.app')
 
-    <h2>Próximamente</h2>
-    <p>Aquí mostraremos nuestro catálogo de productos.</p>
-</body>
-</html>
+@section('title', 'Home - Online Store')
+
+@section('header', 'Welcome to Online Store')
+
+@section('content')
+    <div class="text-center">
+        <h2>Bienvenido a nuestra tienda</h2>
+
+        <p>
+            Aquí encontrarás nuestros productos disponibles.
+        </p>
+
+        <p class="text-muted">
+            Próximamente mostraremos nuestro catálogo.
+        </p>
+    </div>
+@endsection
