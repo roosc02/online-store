@@ -21,7 +21,9 @@
 
             <div class="navbar-nav">
                <a class="nav-link" href="{{ route('home') }}">Home</a>
+               <a class="nav-link" href="{{ route('products.index') }}">Products</a>
                <a class="nav-link" href="{{ route('about') }}">About</a>
+               
             </div>
         </div>
     </nav>
