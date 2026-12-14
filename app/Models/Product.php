@@ -13,6 +13,11 @@ class Product extends Model
         'name',
         'description',
         'price',
-        'image',
+        'image'
     ];
+
+    public function saleDetails()
+    {
+        return $this->hasMany(SaleDetail::class);
+    }
 }
